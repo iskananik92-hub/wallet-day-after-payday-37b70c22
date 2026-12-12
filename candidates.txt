@@ -1,0 +1,28 @@
+Bounty: Your Wallet the Day After Payday: One Honest Line
+Slug: u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22
+Gate: one line, 1-200 characters (aim 130-190), wallet's own voice, naming the exact purchase/bill/promise that emptied it.
+
+Candidates (character counts are exact, Unicode code points):
+
+1. (133 chars) Yesterday I held $2,140 and felt rich; by 9:03 this morning rent took $1,450, and I'm now guarding $6.18 like it's the family silver.
+2. (137 chars) You promised rent first, then spent $83.97 at the Steam sale at 1:14 a.m. — I'm not empty, I'm hosting eleven games you'll never install.
+3. (137 chars) Payday made me $1,980 strong; one cousin's wedding envelope ($150) and two 'small' noodle orders later, I contain a receipt and optimism.
+4. (133 chars) I survived rent, then your forgotten gym charged $49.99 at 4:02 a.m. and Marcus collected his $120 — I now hold lint with confidence.
+5. (140 chars) You called them 'one small treat': $189 sneakers at 6:47 p.m., then the electric bill at dawn. I am leather around $4.31 and a loyalty card.
+6. (134 chars) Twenty-four hours ago I was $2,300 of pure potential; then came $64.20 of sushi, $38 of 'free delivery' fees, and rent. I whisper now.
+
+Pairwise comparison (humour, specificity, mechanism, twist, relatability, wallet voice):
+
+- 1 vs 2: 1 is the most relatable (rent day) and specific ($2,140 / $1,450 / $6.18 / 9:03), with a decent "family silver" twist, but the mechanism is just a bill arriving — no broken promise, so less humour in one read. 2 adds a promise broken at 1:14 a.m. and a sharper final twist. 2 wins.
+- 2 vs 3: 3 has a culturally specific wedding envelope and a nice "receipt and optimism" ending, but two separate drains blur the mechanism. 2 is one clean cause (Steam sale) against one clear promise (rent first). 2 wins.
+- 2 vs 4: 4 is the closest rival — named creditor (Marcus, $120), forgotten gym at 4:02 a.m., "lint with confidence" twist. But it stacks two drains after rent, so the collapse reads as bad luck, not the owner's own payday choices. 2's self-inflicted 1:14 a.m. sale is funnier and more relatable. 2 wins.
+- 2 vs 5: 5 has the classic "one small treat" ($189 sneakers, 6:47 p.m.) and a good loyalty-card ending, but "electric bill at dawn" is vague next to 2's exact $83.97 and 1:14 a.m. 2 wins on specificity.
+- 2 vs 6: 6's "$38 of 'free delivery' fees" is a strong gag and "I whisper now" is a clean twist, but rent has no amount and the wallet voice is thinner. 2 names the promise, the purchase, the amount, and the time. 2 wins.
+- 4 vs 1/3/5/6: 4 beats the rest on named-person specificity and twist, making it runner-up; it loses only to 2 on mechanism clarity.
+
+Refinement of the winner: candidate 2 lacked an explicit payday anchor and a starting balance, so the collapse had no "before" picture. Adding "Yesterday I held $1,760;" sets the day-after-payday frame, gives the fall a number, and keeps every specific detail and the final twist intact.
+
+Picked line (162 chars):
+Yesterday I held $1,760; you promised rent first, then spent $83.97 at the Steam sale at 1:14 a.m. — I'm not empty, I'm hosting eleven games you'll never install.
+
+Why it fits the winner pattern: concrete details ($1,760 held, $83.97, 1:14 a.m., eleven games), clear mechanism (rent promised first, Steam sale paid instead), second twist in the final words (the wallet is not empty, it is hosting games that will never be installed), all in the wallet's honest first-person voice.
